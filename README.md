@@ -9,3 +9,4 @@ Airi S. - "it's not a bullet train, but it'll get you there!" (just under her fe
 <img src="https://github.com/deltalimaxray/My-Art/blob/main/AncientAmericanTribalGirl.jpg">
 **who notices Val Valentino under what looks like a Black TV Screen resembling Pope Francis.. "Guillotine trick!" #leaf 
 ***now just behind that, in front open curtains; what appears like the Sphinx of my Cat/Son Zeus L!
+****what appears a beanie, the logo of this site - looking like a frog, black of my t-shirt pic with girl..
