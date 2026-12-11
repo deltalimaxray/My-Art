@@ -3,6 +3,6 @@ pictures by me,
 with 'permission' from the Original Owner.. 
 Todd McFarlane - iMAGE Comics - Spawn #181 [August 1, 2008]
 <img src="https://github.com/deltalimaxray/My-Art/blob/main/Wyvern.jpg">
-Airi S. - "it's not a bullet train, but it'll get you there!"
+Airi S. - "it's not a bullet train, but it'll get you there!" (just under her feet, can you plug that key ..?!)
 <img src="https://github.com/deltalimaxray/My-Art/blob/main/Airi.png">
 *notice they're both the same, look around - which bit's are the same ..?!
