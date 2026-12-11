@@ -7,3 +7,4 @@ Airi S. - "it's not a bullet train, but it'll get you there!" (just under her fe
 <img src="https://github.com/deltalimaxray/My-Art/blob/main/Airi.png">
 *notice they're both the same, look around - which bit's are the same ..?! (almost look Egyptian or Last Star Fighter!)
 <img src="https://github.com/deltalimaxray/My-Art/blob/main/AncientAmericanTribalGirl.jpg">
+**who notices Val Valentino under what looks like a Black TV Screen resembling Pope Francis.. "Guillotine trick!"
