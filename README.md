@@ -12,3 +12,4 @@ Airi S. - "it's not a bullet train, but it'll get you there!" (just under her fe
 ****what appears a beanie, the logo of this site - looking like a frog, black of my t-shirt pic with girl..
 *****even the Ancient American are showing support for the Cuban Mermaid (Laodicea of Revelations Churches)! #cultural dress!
 ******notice a hand holding a veil from over eyes, but what is it ..?! (looks another woman in duress, whom ..?!) [behind a Cat/Dog!]
+*******now, just below the leaf, is two triangles - the Thames, and below that a White Ring! (below which appears Aleister Crowley, and below which is a Boot of Kingston!) [silent reference to the Tongue of Italy!]
