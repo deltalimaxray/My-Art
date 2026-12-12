@@ -16,4 +16,4 @@ Airi S. - "it's not a bullet train, but it'll get you there!" (just under her fe
 ********now, just behind that Aleister is a white triangle on the head, resembling the girl above "Airi. S"! 
 *********what is that shape at the back of her, with a white face looking at it ..?! 
 <img src="https://github.com/deltalimaxray/My-Art/blob/main/MaddyBelleUpdate.png">
-**********what can you spot the same, ..?! 
+**********what can you spot the same, ..?! | is that Swiss Guard, ..?! 
