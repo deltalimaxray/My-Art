@@ -14,3 +14,4 @@ Airi S. - "it's not a bullet train, but it'll get you there!" (just under her fe
 ******notice a hand holding a veil from over eyes, but what is it ..?! (looks another woman in duress, whom ..?!) [behind a Cat/Dog!]
 *******now, just below the leaf, is two triangles - the Thames, and below that a White Ring! (below which appears Aleister Crowley, and below which is a Boot of Kingston!) [silent reference to the Tongue of Italy!] {notice the Ring, also resembles a person with an object atop a head!}
 ********now, just behind that Aleister is a white triangle on the head, resembling the girl above "Airi. S"! 
+*********what is that shape at the back of her, with a white face looking at it ..?! 
